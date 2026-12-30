@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>💓</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+<div class="player" id="player">
+  <div class="disc"><span>♥</span></div>
+  <div class="info">
+    <div class="title">عيشالك أحلى سنين </div>
+    <div class="bar" id="bar"><div class="fill" id="fill"></div></div>
+    <div class="time"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+  </div>
+  <button id="playBtn" type="button" aria-label="تشغيل أو إيقاف">⏸</button>
+</div>
+
+<!-- الأنيميشن اللي بيشتغل أول ما تدخل -->
+<div id="intro">
+  <div class="big">♥</div>
+  <div class="typed" id="typed"></div>
+</div>
+
+<div class="stage">
+  <main class="card" id="card">
+
+    <!-- القفل -->
+    <section id="lock">
+      <div class="heart">♥</div>
+      <h1>حبيبة قلبي </h1>
+      <p class="hint">اكتبي الكلمة السرية</p>
+      <input id="word" type="text" autocomplete="off" placeholder="••••••" />
+      <button id="unlock">💕 افتحي 💕</button>
+      <div class="err" id="err"></div>
+    </section>
+
+    <!-- بعد الفتح -->
+    <section id="secret">
+      <div class="heart">♥</div>
+      <div id="lines"></div>
+      <button id="next">📸 ذكرياتنا وعدّاد حبنا 💞</button>
+    </section>
+
+    <!-- الذكريات والعدّاد -->
+    <section id="memories">
+      <div class="heart">♥</div>
+      <h2>حكايتنا 🌹</h2>
+      <div class="dates">
+         6 أكتوبر 2026: أول مرة قلتلك بحبك<br>
+        💞 20 أكتوبر 2026: اعترفتيلي بحبك
+      </div>
+
+      <div class="counter" id="counter">
+        <div class="unit"><b id="cY">0</b><span>سنة</span></div>
+        <div class="unit"><b id="cD">0</b><span>يوم</span></div>
+        <div class="unit"><b id="cH">0</b><span>ساعة</span></div>
+        <div class="unit"><b id="cM">0</b><span>دقيقة</span></div>
+        <div class="unit"><b id="cS">0</b><span>ثانية</span></div>
+      </div>
+      <div class="since">من يوم 19 أكتوبر 2026 الساعة 11:49 مساءً ❤</div>
+
+      <h2>ذكرياتنا عاوزين نبقا نملها بقي 📸</h2>
+      <div class="since">دوسي على أي مربع وحطي صورة وكلمة حلوة</div>
+      <div class="grid" id="grid"></div>
+
+        <p class="cloud-status" id="cloudStatus" role="status" aria-live="polite"></p>
+      <div class="row">
+        <button id="addTile" class="ghost">＋ مربع جديد</button>
+        <button id="back" class="ghost">⬅ رجوع</button>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<div class="garden" id="garden"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
