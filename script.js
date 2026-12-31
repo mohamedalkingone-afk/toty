@@ -1,7 +1,7 @@
 /* ================= عدّل من هنا ================= */
   const SECRET_WORD = "3/8/2009";
 
-  const INTRO_TEXT = "في حد بيحبك أوي... 💕";
+  const INTRO_TEXT = " 💕مداميدو بيحبك اوي💕";
 
   // type: big = سطر كبير وملوّن
   const LINES = [
