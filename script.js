@@ -277,7 +277,9 @@ setInterval(() => {
   function show(view){
     $("secret").style.display   = view === "lines" ? "block" : "none";
     $("memories").style.display = view === "mem"   ? "block" : "none";
+    $("newyear").style.display  = view === "ny"    ? "block" : "none";
     $("card").classList.toggle("wide", view === "mem");
+    $("card").classList.toggle("night", view === "ny");
     $("card").scrollTop = 0;
   }
   $("next").addEventListener("click", () => {
@@ -285,5 +287,10 @@ setInterval(() => {
     for(let i=0;i<20;i++){ setTimeout(plantFlower, i*90); setTimeout(petal, i*80); }
   });
   $("back").addEventListener("click", () => show("lines"));
+  $("newStart").addEventListener("click", () => {
+    show("ny");
+    for(let i=0;i<30;i++){ setTimeout(floatHeart, i*110); }
+  });
+  $("nyBack").addEventListener("click", () => show("mem"));
 
   window.addEventListener("load", typeIntro);
