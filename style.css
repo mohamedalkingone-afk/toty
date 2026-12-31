@@ -206,3 +206,15 @@
     animation:rise linear forwards;
   }
   @keyframes rise{to{transform:translateY(-112vh) rotate(25deg);opacity:0}}
+
+  /* ===== بداية جديدة ===== */
+  #newStart{margin:0 0 20px}
+  #newyear{display:none;line-height:2;font-size:19px;animation:in 1s both}
+  .card.night{background:radial-gradient(circle at 50% 0,#46163f,#12082a 75%);color:#fff1f4}
+  #newyear .moon{font-size:44px}
+  #newyear h2,#newyear h3{color:#ffd58a;margin:6px 0}
+  .ny-letter{margin:18px 0;padding:56px 20px 22px;background:#fff4ec;color:#3b1445;border-radius:160px 160px 16px 16px;box-shadow:0 0 40px rgba(255,143,171,.25)}
+  .ny-letter h3{color:#a3204a!important}
+  .ny-lines{color:#ff8fab;font-style:italic;font-size:21px}
+  .ny-lines p{margin:6px 0}
+  .ny-end{font-size:24px;font-weight:700;color:#ffd58a}
